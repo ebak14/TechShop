@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TechShop</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <h1>TechShop</h1>
+  <nav>
+    <ul>
+      <li><a href="#" id="navHome" class="active">Главная</a></li>
+      <li><a href="#" id="navCatalog">Каталог</a></li>
+      <li><a href="#" id="navCart">Корзина</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main>
+  <section id="homeSection" class="section active">
+    <div class="home-content">
+      <h2>Добро пожаловать в TechShop!</h2>
+      <p>Лучшие гаджеты по доступным ценам!</p>
+      <button id="goCatalog">Перейти в каталог</button>
+    </div>
+  </section>
+  <section id="catalogSection" class="section">
+    <h2>Каталог товаров</h2>
+    <div id="productList" class="products"></div>
+  </section>
+  <section id="cartSection" class="section">
+    <h2>Ваша корзина</h2>
+    <div id="cartItems"></div>
+    <p class="cart-total">Итого: <span id="totalPrice">0 ₽</span></p>
+    <div class="cart-buttons">
+      <button id="clearCart">Очистить корзину</button>
+      <button id="payBtn">Оплатить</button>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <p>© 2025 TechShop | <a href="#" id="contactLink">Контакты</a></p>
+</footer>
+
+<div id="contactModal" class="modal hidden">
+  <div class="modal-content">
+    <span class="close-btn" id="closeModal">&times;</span>
+    <h3>Связаться с нами</h3>
+    <p><strong>Email:</strong> support@techshop.kz</p>
+    <p><strong>Телефон:</strong> +7 (800) 555-35-35</p>
+    <p><strong>Адрес:</strong> Кокшетау, ул. Абая, 42</p>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
